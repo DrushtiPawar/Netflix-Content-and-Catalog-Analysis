@@ -1,7 +1,3 @@
-# 🎬 Netflix Content Library & Trend Analysis Dashboard
-
-![Dashboard Preview]()
-
 Project Overview
 An end-to-end data analysis and business intelligence project exploring Netflix's global catalog of movies and TV shows. This dashboard uncovers trends in content additions over time, audience maturity ratings, genre distributions, and top content-producing countries to support content strategy and catalog decisions.
 
